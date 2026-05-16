@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="title desc">
+  <title id="title">VitalOS beta preview</title>
+  <desc id="desc">Illustrative preview of recovery, sleep quality, daily load, and score confidence.</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#181d20"/>
+      <stop offset="1" stop-color="#0b0c0e"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4c56a"/>
+      <stop offset="1" stop-color="#e8a838"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#93f0cf"/>
+      <stop offset="1" stop-color="#58bf9c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <rect width="960" height="760" rx="48" fill="#101214"/>
+  <circle cx="800" cy="120" r="220" fill="#78d6b5" opacity="0.08"/>
+  <circle cx="170" cy="620" r="230" fill="#e8a838" opacity="0.08"/>
+  <g filter="url(#shadow)">
+    <rect x="278" y="56" width="404" height="648" rx="54" fill="url(#shell)" stroke="#2a3036" stroke-width="3"/>
+    <rect x="304" y="92" width="352" height="576" rx="34" fill="#0d0f11"/>
+    <text x="334" y="144" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="800">Today</text>
+    <text x="334" y="178" fill="#a7b0ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">High confidence - HealthKit synced</text>
+    <g transform="translate(330 214)">
+      <circle cx="150" cy="150" r="112" fill="none" stroke="#22282d" stroke-width="26"/>
+      <circle cx="150" cy="150" r="112" fill="none" stroke="url(#amber)" stroke-width="26" stroke-linecap="round" stroke-dasharray="548 704" transform="rotate(-90 150 150)"/>
+      <text x="150" y="142" text-anchor="middle" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" font-weight="850">78</text>
+      <text x="150" y="178" text-anchor="middle" fill="#a7b0ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">VitalOS Score</text>
+    </g>
+    <g transform="translate(334 526)">
+      <rect width="292" height="56" rx="14" fill="#151a1d" stroke="#2a3036"/>
+      <text x="18" y="35" fill="#78d6b5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800">Recovery</text>
+      <text x="260" y="35" text-anchor="end" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="800">82</text>
+    </g>
+    <g transform="translate(334 594)">
+      <rect width="137" height="48" rx="13" fill="#151a1d" stroke="#2a3036"/>
+      <text x="16" y="30" fill="#78a8ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="800">Sleep 74</text>
+      <rect x="155" width="137" height="48" rx="13" fill="#151a1d" stroke="#2a3036"/>
+      <text x="171" y="30" fill="#f08a6a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="800">Load 61</text>
+    </g>
+  </g>
+  <g transform="translate(78 190)">
+    <rect width="206" height="122" rx="22" fill="#121416" stroke="#2a3036"/>
+    <text x="24" y="40" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="800">Score Receipt</text>
+    <text x="24" y="76" fill="#78d6b5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">+ HRV above baseline</text>
+    <text x="24" y="102" fill="#f08a6a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">- Sleep debt rising</text>
+  </g>
+  <g transform="translate(680 448)">
+    <rect width="210" height="122" rx="22" fill="#121416" stroke="#2a3036"/>
+    <text x="24" y="40" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="800">Confidence</text>
+    <rect x="24" y="66" width="154" height="12" rx="6" fill="#242b30"/>
+    <rect x="24" y="66" width="126" height="12" rx="6" fill="url(#mint)"/>
+    <text x="24" y="102" fill="#a7b0ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">Coverage + freshness</text>
+  </g>
+</svg>

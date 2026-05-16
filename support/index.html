@@ -3,60 +3,33 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="VitalOS Beta support, feedback, and private data reporting guidance."
+    />
     <title>VitalOS Support</title>
-    <style>
-      :root {
-        color-scheme: dark;
-        --bg: #0b0c0e;
-        --card: #121416;
-        --border: #252a30;
-        --text: #eaedf0;
-        --muted: #a0a7b3;
-        --gold: #e8a838;
-      }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.6;
-      }
-      main {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 56px 24px;
-      }
-      h1 {
-        font-size: 40px;
-        line-height: 1.1;
-        margin: 0 0 8px;
-      }
-      h2 {
-        margin-top: 32px;
-      }
-      p,
-      li {
-        color: var(--muted);
-        font-size: 17px;
-      }
-      a {
-        color: var(--gold);
-      }
-      .card {
-        border: 1px solid var(--border);
-        background: var(--card);
-        border-radius: 8px;
-        padding: 18px 20px;
-        margin: 24px 0;
-      }
-    </style>
+    <link rel="stylesheet" href="../assets/site.css" />
   </head>
   <body>
-    <main>
-      <h1>VitalOS Support</h1>
-      <p>VitalOS is currently in iOS beta.</p>
+    <header class="site-header">
+      <a class="brand" href="../">VitalOS Beta</a>
+      <nav aria-label="Public pages">
+        <a href="../product/">Product</a>
+        <a href="../algorithm/">Score Algorithm</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/" aria-current="page">Support</a>
+      </nav>
+    </header>
 
-      <div class="card">
+    <main class="doc-page">
+      <p class="eyebrow">Support</p>
+      <h1>VitalOS Support</h1>
+      <p class="lede">
+        VitalOS is currently in iOS beta. Please keep personal health data out of public issues,
+        screenshots, and shared channels.
+      </p>
+
+      <div class="notice">
         <p>
           For beta support, privacy questions, or data issue reports, email
           <a href="mailto:ankit.kumar3514@gmail.com">ankit.kumar3514@gmail.com</a>.
@@ -67,14 +40,39 @@
       <p>If a real Apple Health number looks wrong in VitalOS:</p>
       <ul>
         <li>Re-sync HealthKit in the app.</li>
-        <li>Export QA data only if requested for beta debugging.</li>
         <li>Compare the same date in Apple Health.</li>
         <li>Include what Apple Health showed and what VitalOS showed.</li>
+        <li>Share a QA export only if requested for beta debugging.</li>
       </ul>
-
       <p>
         QA exports may include health samples. Do not post them publicly or in group channels.
       </p>
+
+      <h2>What To Include</h2>
+      <ul>
+        <li>iPhone model and iOS version.</li>
+        <li>Apple Watch model and watchOS version, if applicable.</li>
+        <li>VitalOS build number.</li>
+        <li>The date range where the issue appeared.</li>
+        <li>Whether Apple Health shows the expected value for the same date range.</li>
+      </ul>
+
+      <h2>What Not To Include Publicly</h2>
+      <ul>
+        <li>Raw HealthKit exports.</li>
+        <li>Screenshots with identifiable health data unless you have redacted them.</li>
+        <li>TestFlight invite links or private beta group details.</li>
+        <li>Secrets, API keys, tokens, or internal logs.</li>
+      </ul>
     </main>
+
+    <footer class="site-footer">
+      <p>VitalOS Beta is for general wellness and fitness insight. It is not medical advice.</p>
+      <p>
+        <a href="../product/">Product</a>
+        <a href="../algorithm/">Score Algorithm</a>
+        <a href="../privacy/">Privacy</a>
+      </p>
+    </footer>
   </body>
 </html>

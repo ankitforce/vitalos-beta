@@ -1,0 +1,39 @@
+name: Public beta page feedback
+description: Report a public docs, website, wording, or accessibility issue. Do not include private health data.
+title: "[Public beta pages]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the VitalOS public beta pages.
+
+        Do not include raw HealthKit data, QA exports, private TestFlight details, secrets, or screenshots with identifiable health data. Email private reports to ankit.kumar3514@gmail.com.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Product overview
+        - Score algorithm
+        - Privacy policy
+        - Support page
+        - README or repository docs
+        - Visual asset
+        - Accessibility
+        - Other public-page issue
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should change?
+      description: Describe the public page issue without sharing private health data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Suggested wording or expected behavior
+      description: Optional. Share a safer wording suggestion, broken link target, or expected public-page behavior.
+    validations:
+      required: false

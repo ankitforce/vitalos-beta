@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="What VitalOS Beta is, how to use it, why it exists, and what advantages it offers for Apple Watch and Apple Health users."
+    />
+    <title>What Is VitalOS?</title>
+    <link rel="stylesheet" href="../assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../">VitalOS Beta</a>
+      <nav aria-label="Public pages">
+        <a href="../product/" aria-current="page">Product</a>
+        <a href="../algorithm/">Score Algorithm</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </header>
+
+    <main class="doc-page">
+      <p class="eyebrow">Product overview</p>
+      <h1>What is VitalOS?</h1>
+      <p class="lede">
+        VitalOS is an iOS wellness beta for people who use Apple Watch and Apple Health. It turns
+        health and activity signals into explainable daily scores with confidence labels and score
+        receipts.
+      </p>
+
+      <div class="image-row">
+        <div>
+          <h2>What It Helps You Understand</h2>
+          <p>
+            VitalOS focuses on the questions people ask every morning: did I recover well, was my
+            sleep good enough, how heavy is today's load, and how much should I trust the score?
+          </p>
+        </div>
+        <img
+          class="inline-visual"
+          src="../assets/vitalos-beta-preview.svg"
+          alt="Illustrative VitalOS beta preview with recovery, sleep quality, daily load, and confidence"
+        />
+      </div>
+
+      <h2>How To Use It</h2>
+      <ol>
+        <li>Install the VitalOS beta build on iPhone.</li>
+        <li>Open VitalOS and grant only the Apple Health permissions you want to share.</li>
+        <li>Let the app sync recent HealthKit samples from the device.</li>
+        <li>Review Recovery, Sleep Quality, Daily Load, and Confidence.</li>
+        <li>Open the score receipt to see which signals changed the score.</li>
+        <li>Compare unusual values against Apple Health before acting on them.</li>
+      </ol>
+
+      <h2>Advantages</h2>
+      <ul>
+        <li>Local-first MVP: the current beta does not automatically send HealthKit data to a backend.</li>
+        <li>Score receipts: scores include supporting signals and missing-data notes.</li>
+        <li>Confidence labels: incomplete data should reduce certainty instead of pretending precision.</li>
+        <li>Personal baselines: scores compare signals against your own recent history when enough data exists.</li>
+        <li>No ads in the MVP: HealthKit data is not used for advertising, resale, or ad-related mining.</li>
+        <li>Plain-language caveats: VitalOS states when it is unsure and when a score is only a wellness estimate.</li>
+      </ul>
+
+      <h2>Why VitalOS</h2>
+      <p>
+        Apple Health stores powerful signals, but users often see them as separate charts. VitalOS
+        is built around explainability: one daily view, transparent scoring, and clear confidence
+        when sleep, HRV, heart rate, movement, oxygen, or workout data is missing.
+      </p>
+
+      <h2>Beta Boundaries</h2>
+      <ul>
+        <li>VitalOS is for general wellness and fitness insight, not medical advice.</li>
+        <li>Scores can be wrong when wearable data is inaccurate, delayed, incomplete, or affected by travel, illness, alcohol, stress, or unusual routines.</li>
+        <li>The current beta is iOS-first and HealthKit-first.</li>
+        <li>Direct Garmin, WHOOP, Oura, Fitbit, Samsung Health, Android Health Connect, cloud sync, accounts, subscriptions, and AI coaching are not included in the current MVP unless a later build says otherwise.</li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <p>VitalOS Beta is for general wellness and fitness insight. It is not medical advice.</p>
+      <p>
+        <a href="../algorithm/">Score Algorithm</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>

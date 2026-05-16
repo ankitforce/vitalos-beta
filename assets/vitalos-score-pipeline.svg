@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="title desc">
+  <title id="title">VitalOS score pipeline</title>
+  <desc id="desc">HealthKit signals are normalized against baselines, scored, checked for confidence, and shown as score receipts.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#e8a838"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="620" rx="42" fill="#101214"/>
+  <circle cx="1040" cy="70" r="220" fill="#78a8ff" opacity="0.08"/>
+  <circle cx="100" cy="540" r="220" fill="#78d6b5" opacity="0.08"/>
+  <text x="60" y="82" fill="#f0f3f1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="34" font-weight="850">Score pipeline</text>
+  <text x="60" y="118" fill="#a7b0ad" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">From permitted HealthKit data to explainable wellness scores.</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <g transform="translate(60 190)">
+      <rect width="190" height="230" rx="24" fill="#121416" stroke="#2a3036"/>
+      <text x="24" y="44" fill="#78d6b5" font-size="16" font-weight="850">HealthKit Signals</text>
+      <text x="24" y="86" fill="#a7b0ad" font-size="15">HRV</text>
+      <text x="24" y="118" fill="#a7b0ad" font-size="15">Resting HR</text>
+      <text x="24" y="150" fill="#a7b0ad" font-size="15">Sleep</text>
+      <text x="24" y="182" fill="#a7b0ad" font-size="15">Activity</text>
+      <text x="24" y="214" fill="#a7b0ad" font-size="15">Respiration</text>
+    </g>
+    <path d="M270 305 H350" stroke="#e8a838" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(370 190)">
+      <rect width="190" height="230" rx="24" fill="#121416" stroke="#2a3036"/>
+      <text x="24" y="44" fill="#e8a838" font-size="16" font-weight="850">Baselines</text>
+      <text x="24" y="88" fill="#a7b0ad" font-size="15">Rolling median</text>
+      <text x="24" y="122" fill="#a7b0ad" font-size="15">Recent variance</text>
+      <text x="24" y="156" fill="#a7b0ad" font-size="15">Sample coverage</text>
+      <text x="24" y="190" fill="#a7b0ad" font-size="15">Freshness check</text>
+    </g>
+    <path d="M580 305 H660" stroke="#e8a838" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(680 190)">
+      <rect width="190" height="230" rx="24" fill="#121416" stroke="#2a3036"/>
+      <text x="24" y="44" fill="#78a8ff" font-size="16" font-weight="850">Scores</text>
+      <text x="24" y="88" fill="#a7b0ad" font-size="15">Recovery</text>
+      <text x="24" y="122" fill="#a7b0ad" font-size="15">Sleep quality</text>
+      <text x="24" y="156" fill="#a7b0ad" font-size="15">Daily load</text>
+      <text x="24" y="190" fill="#a7b0ad" font-size="15">Today score</text>
+    </g>
+    <path d="M890 305 H970" stroke="#e8a838" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(990 190)">
+      <rect width="70" height="230" rx="24" fill="#121416" stroke="#2a3036"/>
+      <text x="35" y="86" text-anchor="middle" fill="#f0f3f1" font-size="16" font-weight="850">Score</text>
+      <text x="35" y="114" text-anchor="middle" fill="#f0f3f1" font-size="16" font-weight="850">Receipt</text>
+      <circle cx="35" cy="166" r="19" fill="#78d6b5"/>
+      <circle cx="35" cy="214" r="19" fill="#f08a6a"/>
+    </g>
+  </g>
+</svg>

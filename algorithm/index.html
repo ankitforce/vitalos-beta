@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="VitalOS Beta public score algorithm, including recovery, sleep quality, daily load, confidence, and score receipt transparency."
+    />
+    <title>VitalOS Score Algorithm</title>
+    <link rel="stylesheet" href="../assets/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../">VitalOS Beta</a>
+      <nav aria-label="Public pages">
+        <a href="../product/">Product</a>
+        <a href="../algorithm/" aria-current="page">Score Algorithm</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </header>
+
+    <main class="doc-page">
+      <p class="eyebrow">Transparency</p>
+      <h1>How VitalOS Calculates Scores</h1>
+      <p class="lede">
+        VitalOS scores are wellness estimates built from Apple Health signals, personal rolling
+        baselines, missing-data checks, and confidence labels. They are not clinical measurements.
+      </p>
+
+      <img
+        class="inline-visual"
+        src="../assets/vitalos-score-pipeline.svg"
+        alt="VitalOS score pipeline from HealthKit signals to baselines, score modules, confidence, and score receipts"
+      />
+
+      <h2>Score Ingredients</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Score</th>
+            <th>Current beta ingredients</th>
+            <th>What it means</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Recovery</td>
+            <td>HRV, resting heart rate, prior-night sleep, recent load, respiratory rate, blood oxygen when available</td>
+            <td>How ready the body may be to absorb stress today.</td>
+          </tr>
+          <tr>
+            <td>Sleep Quality</td>
+            <td>Sleep duration, sleep schedule consistency, sleep stages when available, interruptions, sleep debt</td>
+            <td>How supportive last night's sleep appears for recovery.</td>
+          </tr>
+          <tr>
+            <td>Daily Load</td>
+            <td>Active energy, steps, exercise minutes, workouts, recent trend against baseline</td>
+            <td>How much activity burden is accumulating today.</td>
+          </tr>
+          <tr>
+            <td>VitalOS Today Score</td>
+            <td>Recovery, Sleep Quality, and Load Balance</td>
+            <td>A simple daily wellness summary, weighted toward recovery and sleep.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Normalization</h2>
+      <p>
+        VitalOS compares most signals to a personal rolling baseline instead of a universal ideal.
+        When enough data exists, the beta model uses a recent baseline window, a robust median, and
+        a capped deviation so one unusual sample does not dominate the day.
+      </p>
+      <pre><code>signal_delta = clamp((today_value - rolling_median_28d) / rolling_mad_28d, -3, 3)
+signal_score = map_delta_to_0_100(signal_delta)
+
+// For signals where lower is usually better, such as resting heart rate:
+signal_score = 100 - map_delta_to_0_100(signal_delta)</code></pre>
+
+      <h2>Current Beta Formula</h2>
+      <p>
+        The exact implementation may change during beta calibration. The public target model is:
+      </p>
+      <pre><code>recovery =
+  0.30 * hrv_score +
+  0.20 * resting_heart_rate_score +
+  0.25 * sleep_quality_score +
+  0.15 * recent_load_balance_score +
+  0.10 * oxygen_respiration_score
+
+sleep_quality =
+  0.40 * duration_score +
+  0.20 * consistency_score +
+  0.20 * sleep_stage_score +
+  0.20 * interruption_score
+
+daily_load =
+  0.35 * active_energy_score +
+  0.25 * exercise_minutes_score +
+  0.20 * step_score +
+  0.20 * workout_intensity_score
+
+vitalos_today =
+  0.45 * recovery +
+  0.35 * sleep_quality +
+  0.20 * load_balance_score</code></pre>
+
+      <h2>Confidence</h2>
+      <p>
+        Confidence is separate from the score. A high score with low confidence should be treated as
+        weak evidence. Missing permissions, missing samples, delayed sync, or unstable baselines
+        lower confidence.
+      </p>
+      <pre><code>confidence =
+  0.45 * required_signal_coverage +
+  0.35 * data_freshness +
+  0.20 * baseline_stability</code></pre>
+
+      <h2>Score Receipts</h2>
+      <p>VitalOS should show why a score moved, including:</p>
+      <ul>
+        <li>Signals that raised the score.</li>
+        <li>Signals that lowered the score.</li>
+        <li>Signals that were missing or stale.</li>
+        <li>Whether confidence is low, medium, or high.</li>
+      </ul>
+
+      <h2>Limits</h2>
+      <ul>
+        <li>VitalOS does not diagnose, treat, cure, monitor, or prevent medical conditions.</li>
+        <li>Scores are influenced by wearable availability, sensor quality, permissions, and sync timing.</li>
+        <li>Travel, illness, stress, alcohol, medications, shift work, and device fit can move signals in ways the beta may not understand.</li>
+        <li>Do not use VitalOS to make medical, emergency, legal, financial, or safety decisions.</li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <p>VitalOS Beta is for general wellness and fitness insight. It is not medical advice.</p>
+      <p>
+        <a href="../product/">Product</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </p>
+    </footer>
+  </body>
+</html>
