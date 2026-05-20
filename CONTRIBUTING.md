@@ -26,7 +26,7 @@ Do not include:
 - Security vulnerabilities.
 
 Send sensitive reports privately to
-[ankit.kumar3514@gmail.com](mailto:ankit.kumar3514@gmail.com).
+[akcoder303@gmail.com](mailto:akcoder303@gmail.com).
 
 ## License Status
 

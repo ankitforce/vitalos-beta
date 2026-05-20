@@ -5,7 +5,7 @@
 Please do not open a public issue for security vulnerabilities or possible health-data exposure.
 
 Email security and privacy-sensitive reports to:
-[ankit.kumar3514@gmail.com](mailto:ankit.kumar3514@gmail.com)
+[akcoder303@gmail.com](mailto:akcoder303@gmail.com)
 
 Include:
 

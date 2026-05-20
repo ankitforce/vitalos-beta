@@ -61,4 +61,4 @@ Safer copy:
 Public issue reports should not include raw health samples, QA exports, TestFlight invite links, private beta group details, or screenshots with identifiable health data.
 
 Use private email for sensitive reports:
-[ankit.kumar3514@gmail.com](mailto:ankit.kumar3514@gmail.com)
+[akcoder303@gmail.com](mailto:akcoder303@gmail.com)
